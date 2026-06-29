@@ -118,7 +118,7 @@
 
     </div>
 
-</head>
+
 
 <html lang="en">
 <head>
